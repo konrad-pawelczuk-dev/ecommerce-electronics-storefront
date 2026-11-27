@@ -2,21 +2,21 @@
   {
     "id": 1,
     "name": "Apex Predator X9000",
-    "image": "/images/Apex-Predator-X9000.png"
+    "image": "images/Apex-Predator-X9000.png"
   },
   {
     "id": 2,
     "name": "Auralis Pro X1",
-    "image": "/images/Auralis-Pro-X1.png"
+    "image": "images/Auralis-Pro-X1.png"
   },
   {
     "id": 3,
     "name": "PhantomStrike V12",
-    "image": "/images/PhantomStrike-V12.png"
+    "image": "images/PhantomStrike-V12.png"
   },
   {
     "id": 4,
     "name": "TitanForge Elite",
-    "image": "/images/TitanForge-Elite.png"
+    "image": "images/TitanForge-Elite.png"
   }
 ]

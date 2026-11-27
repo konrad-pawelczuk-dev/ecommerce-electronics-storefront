@@ -2,21 +2,21 @@
   {
     "id": 1,
     "name": "Laptops",
-    "image": "/images/home-laptop.png"
+    "image": "images/home-laptop.png"
   },
   {
     "id": 2,
     "name": "Desktop Computers",
-    "image": "/images/home-computer.png"
+    "image": "images/home-computer.png"
   },
   {
     "id": 3,
     "name": "Headphones",
-    "image": "/images/home-headphones.png"
+    "image": "images/home-headphones.png"
   },
   {
     "id": 4,
     "name": "Accessories",
-    "image": "/images/home-accessories.png"
+    "image": "images/home-accessories.png"
   }
 ]
