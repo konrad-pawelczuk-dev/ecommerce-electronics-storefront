@@ -2,11 +2,13 @@
 <div class="products-container">
   <mat-form-field appearance="outline" class="search-field">
     <mat-label>Search Products</mat-label>
-    <!-- [()] does event and property binding at once,
-     ngModel will bind the input to the component state,
-     angular 17 onwards you template binding understands
-     writable signals "searchTerm"-->
-    <input [(ngModel)]="searchTerm" matInput placeholder="e.g. headphones" />
+    <input
+      id="product-search"
+      name="productSearch"
+      [(ngModel)]="searchTerm"
+      matInput
+      placeholder="e.g. headphones"
+    />
   </mat-form-field>
 
   <!--

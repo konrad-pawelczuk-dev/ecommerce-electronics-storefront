@@ -1,0 +1,278 @@
+.home-banner {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+  margin-top: 12px;
+}
+
+.categories-section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 50px;
+  margin-bottom: 12px;
+}
+
+.category-card {
+  width: 280px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.category-card img[mat-card-image] {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  margin: 0;
+}
+
+.mat-card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 0;
+}
+
+.home-card-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #d7e6f4;
+  color: #1976d2;
+}
+
+.category-title {
+  font-size: 18px;
+  font-weight: 600px;
+  padding: 12px;
+  color: #1976d2;
+}
+
+.go-to-laptops {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  margin-right: 5px;
+  color: #1976d2;
+}
+
+mat-card-title {
+  padding: 12px;
+}
+
+.categories-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.shop-by-category {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #1976d2;
+}
+
+.horizontal-line {
+  border: none;
+  height: 2px;
+  background-color: #b0b8c2;
+  margin: 32px 0;
+}
+
+.featured-heading {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #1976d2;
+}
+
+.featured-heading h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 50px 0 12px;
+}
+
+.featured-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.featured-card {
+  width: 280px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.featured-card img[mat-card-image] {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 0;
+}
+
+.featured-card-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #d7e6f4;
+  color: #1976d2;
+}
+
+.featured-card-container mat-card-title {
+  padding: 12px;
+}
+
+.go-to-featured {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  margin-right: 5px;
+  color: #1976d2;
+}
+
+.service-toolbar {
+  margin-top: 64px;
+  height: 175px;
+}
+
+@media (max-width: 600px) {
+  .home-banner {
+    height: auto;
+    object-fit: contain;
+  }
+
+  .category-card img[mat-card-image] {
+    height: 180px;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
+.service-toolbar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  background-color: #244b75;
+  color: #ffffff;
+  box-sizing: border-box;
+  padding-inline: 48px;
+  border-radius: 16px;
+}
+
+.service-toolbar > div {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.service-toolbar > div:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 20%;
+  right: 0;
+  height: 60%;
+  border-right: 1px solid #ffffff;
+}
+
+.service-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.service-item mat-icon {
+  font-size: 48px;
+  width: 48px;
+  height: 48px;
+}
+
+.service-item h3 {
+  font-size: 18px;
+}
+
+.service-item p {
+  font-size: 16px;
+  color: grey;
+}
+
+.safety-check {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.safety-check mat-icon {
+  font-size: 48px;
+  width: 48px;
+  height: 48px;
+}
+
+.safety-check h3 {
+  font-size: 18px;
+}
+
+.safety-check p {
+  font-size: 16px;
+  color: grey;
+}
+
+.headphones {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.headphones mat-icon {
+  font-size: 48px;
+  width: 48px;
+  height: 48px;
+}
+
+.headphones h3 {
+  font-size: 18px;
+}
+
+.headphones p {
+  font-size: 16px;
+  color: grey;
+}
+
+@media (max-width: 600px) {
+  .service-toolbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    height: auto;
+    min-height: 0;
+    padding: 20px 16px;
+  }
+
+  .service-toolbar > div {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .service-toolbar > div:not(:last-child)::after {
+    top: auto;
+    right: 10%;
+    bottom: -10px;
+    left: 10%;
+    height: 0;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+  }
+}

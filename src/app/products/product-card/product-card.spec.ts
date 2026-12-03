@@ -12,6 +12,13 @@ describe('ProductCard', () => {
     }).compileComponents();
 
     fixture = TestBed.createComponent(ProductCard);
+    fixture.componentRef.setInput('product', {
+      id: 1,
+      name: 'Test Product',
+      description: 'Test description',
+      price: 100,
+      image: 'test.jpg',
+    });
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

@@ -9,17 +9,80 @@
   position: relative;
   box-shadow: 0 1px 8px rgb(0, 0, 0, .3);
   z-index: 9;
+  background-color: #D7E6F4;
+}
+
+.desktop-nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.desktop-nav button {
+  position: relative;
+  color:  #244B75;
+}
+
+.desktop-nav button:hover,
+.desktop-nav button.active {
+  color: #1976d2;
+}
+
+.desktop-nav button.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #1976d2;
+}
+
+.branding-text {
+  color: #244B75;
+}
+
+.branding,
+.desktop-nav button,
+.header-actions button,
+.header-actions mat-icon {
+  color: #244B75;
 }
 
 .branding {
   display: flex;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  align-items: center;
+  gap: 8px;
   margin: auto 0;
+  padding: 0 16px 0 8px;
   font-size: 18px;
   line-height: normal;
-  padding: 0 16px 0 8px;
+  white-space: nowrap;
+
+}
+
+.branding-logo {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  transform: translateY(0);
+}
+
+
+.branding-text {
+  position: relative; // Allows the text to be repositioned without affecting the layout.
+  left: 10px;          // Moves the text 6px to the right.
+  top: -6px;          // Moves the text 4px upward.
+  transform: none;    // Removes any previous transform positioning.
 }
 
 button > mat-icon {
@@ -29,17 +92,10 @@ button > mat-icon {
 }
 
 .branding {
-  display: flex;
-  align-items: center;
-  gap: 8px;
+  --mat-button-text-hover-state-layer-opacity: 0;
+  --mat-button-text-focus-state-layer-opacity: 0;
+  --mat-button-text-pressed-state-layer-opacity: 0;
 }
-
-.branding mat-icon {
-  font-size: 28px;
-  width: 28px;
-  height: 28px;
-}
-
 
 .menu {
   display: none;

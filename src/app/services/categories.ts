@@ -7,7 +7,7 @@ import { Category } from '../home/categories';
   providedIn: 'root',
 })
 export class Categories {
-  private http = inject(HttpClient);
+  private readonly http = inject(HttpClient);
 
   getCategories(): Observable<Category[]> {
     return this.http.get<Category[]>('categories.json');

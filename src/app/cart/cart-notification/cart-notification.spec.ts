@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog';
 
 import { CartNotification } from './cart-notification';
 
@@ -9,6 +10,10 @@ describe('CartNotification', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [CartNotification],
+      providers: [
+        { provide: MatDialogRef, useValue: { close: () => undefined } },
+        { provide: MAT_DIALOG_DATA, useValue: { message: 'Test message', action: 'add' } },
+      ],
     }).compileComponents();
 
     fixture = TestBed.createComponent(CartNotification);

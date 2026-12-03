@@ -1,35 +1,41 @@
 <mat-toolbar class="main-header">
   <mat-menu #menu="matMenu">
+    <button routerLink="/" mat-menu-item>Home</button>
     <button routerLink="/products" mat-menu-item>Products</button>
     <button routerLink="/about" mat-menu-item>About</button>
     <button routerLink="/contact" mat-menu-item>Contact</button>
-    <button routerLink="/sign-in" mat-menu-item>SignIn</button>
+    <button routerLink="/sign-in" mat-menu-item>Sign In</button>
   </mat-menu>
 
-  <!-- Home / Branding -->
-  <button mat-button class="branding" routerLink="/">
-    <mat-icon fontIcon="home"></mat-icon>
-    Electronics
+  <button mat-button class="branding" routerLink="/" disableRipple>
+    <img src="ecommerce.png" alt="" class="branding-logo" />
+    <span class="branding-text">Electronics</span>
   </button>
 
-  <span class="spacer"></span>
+
 
   <!-- Desktop navigation -->
   <div class="desktop-nav">
+    <button matButton routerLink="/">Home</button>
     <button matButton routerLink="/products">Products</button>
     <button matButton routerLink="/about">About</button>
     <button matButton routerLink="/contact">Contact</button>
-    <button matButton routerLink="/sign-in">Sign In</button>
   </div>
-  <!-- Shopping cart -->
-  <button class="shopping-cart" matButton routerLink="/cart" aria-label="Shopping cart">
-    <mat-icon
-      [matBadge]="cartService.totalItems()"
-      [matBadgeHidden]="cartService.totalItems() === 0"
-      matBadgeDescription="Number of items in the cart"
-      fontIcon="shopping_cart"
-    ></mat-icon>
-  </button>
+
+  <div class="header-actions">
+    <!-- Sign in button -->
+    <button matButton routerLink="/sign-in">Sign In</button>
+    <!-- Shopping cart button -->
+    <button class="shopping-cart" matButton routerLink="/cart" aria-label="Shopping cart">
+      <mat-icon
+        aria-hidden="false"
+        [matBadge]="cartService.totalItems()"
+        [matBadgeHidden]="cartService.totalItems() === 0"
+        matBadgeDescription="Number of items in the cart"
+        fontIcon="shopping_cart"
+      ></mat-icon>
+    </button>
+  </div>
 
   <!-- Hamburger menu -->
   <button class="menu" matButton [matMenuTriggerFor]="menu" aria-label="Open menu">

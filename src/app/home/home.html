@@ -1,1 +1,100 @@
-<p>home works!</p>
+<!-- home banner -->
+<section>
+  <img src="images/home-banner.png" alt="Electronics banner" class="home-banner" />
+</section>
+
+<!-- horzontal line breack -->
+<hr class="horizontal-line" />
+
+<!-- shop by categorie section -->
+@if (!categoriesLoading() && !featuredLoading()) {
+  <section class="categories-section">
+    <div class="shop-by-category">
+      <h2>Shop by Category</h2>
+    </div>
+
+    <div class="categories-container">
+      @if (categoriesError()) {
+        <p class="load-error">{{ categoriesError() }}</p>
+      } @else {
+        @for (category of categoryObject(); track category.id) {
+          <mat-card class="category-card">
+            <img mat-card-image [src]="category.image" [alt]="category.name" />
+
+            <div class="home-card-container">
+              <mat-card-title>{{ category.name }}</mat-card-title>
+              <button matButton class="go-to-laptops" (click)="goToLaptopsButton()">
+                <mat-icon>arrow_forward</mat-icon>
+              </button>
+            </div>
+          </mat-card>
+        } @empty {
+          <div class="empty-state">
+            <mat-icon>inventory_2</mat-icon>
+            <p>No categories available.</p>
+          </div>
+        }
+      }
+    </div>
+  </section>
+
+  <!-- shop by feature item section-->
+  <section class="featured-section">
+    <div class="featured-heading">
+      <h2>Featured Section</h2>
+    </div>
+
+    <div class="featured-container">
+      @if (featuredError()) {
+        <p class="load-error">{{ featuredError() }}</p>
+      } @else {
+        @for (featured of featuredObject(); track featured.id) {
+          <mat-card class="featured-card">
+            <img mat-card-image [src]="featured.image" [alt]="featured.name" />
+
+            <div class="featured-card-container">
+              <mat-card-title>{{ featured.name }}</mat-card-title>
+              <button matButton class="go-to-featured" (click)="goToFeaturedButton()">
+                <mat-icon>arrow_forward</mat-icon>
+              </button>
+            </div>
+          </mat-card>
+        } @empty {
+          <div class="empty-state">
+            <mat-icon>inventory_2</mat-icon>
+            <p>No featured items available.</p>
+          </div>
+        }
+      }
+    </div>
+  </section>
+}
+
+<!-- services -->
+<section class="section-services">
+  <mat-toolbar class="service-toolbar">
+    <div class="service-item">
+      <mat-icon>local_shipping</mat-icon>
+      <div>
+        <h3>Fast & Reliable Shipping</h3>
+        <p>Get your order quickly</p>
+      </div>
+    </div>
+
+    <div class="safety-check">
+      <mat-icon>safety_check</mat-icon>
+      <div>
+        <h3>Secure Checkout</h3>
+        <p>Shop with confidence</p>
+      </div>
+    </div>
+
+    <div class="headphones">
+      <mat-icon>headphones</mat-icon>
+      <div>
+        <h3>Dedicated Support</h3>
+        <p>We're here to help</p>
+      </div>
+    </div>
+  </mat-toolbar>
+</section>
