@@ -49,7 +49,7 @@
 
 .category-title {
   font-size: 18px;
-  font-weight: 600px;
+  font-weight: 600;
   padding: 12px;
   color: #1976d2;
 }
@@ -141,11 +141,6 @@ mat-card-title {
   color: #1976d2;
 }
 
-.service-toolbar {
-  margin-top: 64px;
-  height: 175px;
-}
-
 @media (max-width: 600px) {
   .home-banner {
     height: auto;
@@ -160,6 +155,9 @@ mat-card-title {
 }
 
 .service-toolbar {
+  margin-top: 64px;
+  height: 175px;
+
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: stretch;
@@ -186,67 +184,33 @@ mat-card-title {
   border-right: 1px solid #ffffff;
 }
 
-.service-item {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-}
-
-.service-item mat-icon {
-  font-size: 48px;
-  width: 48px;
-  height: 48px;
-}
-
-.service-item h3 {
-  font-size: 18px;
-}
-
-.service-item p {
-  font-size: 16px;
-  color: grey;
-}
-
-.safety-check {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.safety-check mat-icon {
-  font-size: 48px;
-  width: 48px;
-  height: 48px;
-}
-
-.safety-check h3 {
-  font-size: 18px;
-}
-
-.safety-check p {
-  font-size: 16px;
-  color: grey;
-}
-
+.service-item,
+.safety-check,
 .headphones {
   display: flex;
   align-items: center;
   gap: 12px;
 }
 
+.service-item mat-icon,
+.safety-check mat-icon,
 .headphones mat-icon {
   font-size: 48px;
   width: 48px;
   height: 48px;
 }
 
+.service-item h3,
+.safety-check h3,
 .headphones h3 {
   font-size: 18px;
 }
 
+.service-item p,
+.safety-check p,
 .headphones p {
   font-size: 16px;
-  color: grey;
+  color: #dfe7ef;
 }
 
 @media (max-width: 600px) {
@@ -274,5 +238,13 @@ mat-card-title {
     height: 0;
     border-right: 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+  }
+}
+
+
+@media (max-width: 600px) {
+  .category-card,
+  .featured-card {
+    width: calc(50% - 10px);
   }
 }

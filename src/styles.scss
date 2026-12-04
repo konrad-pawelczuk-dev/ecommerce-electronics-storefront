@@ -54,7 +54,6 @@ body {
   padding: 0;
   box-sizing: border-box;
 }
-
 */
 
 .search-field .mat-mdc-text-field-wrapper {
@@ -74,4 +73,10 @@ body {
     height: auto !important;
     max-height: 70vh;
   }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
