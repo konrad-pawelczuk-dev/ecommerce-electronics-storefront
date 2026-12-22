@@ -9,12 +9,9 @@
 
   <button mat-button class="branding" routerLink="/" disableRipple>
     <img src="ecommerce.png" alt="" class="branding-logo" />
-    <span class="branding-text">Electronics</span>
+    <span class="branding-text">ElectronicsX</span>
   </button>
 
-
-
-  <!-- Desktop navigation -->
   <div class="desktop-nav">
     <button matButton routerLink="/">Home</button>
     <button matButton routerLink="/products">Products</button>
@@ -23,9 +20,7 @@
   </div>
 
   <div class="header-actions">
-    <!-- Sign in button -->
     <button matButton routerLink="/sign-in">Sign In</button>
-    <!-- Shopping cart button -->
     <button class="shopping-cart" matButton routerLink="/cart" aria-label="Shopping cart">
       <mat-icon
         aria-hidden="false"
@@ -36,8 +31,6 @@
       ></mat-icon>
     </button>
   </div>
-
-  <!-- Hamburger menu -->
   <button class="menu" matButton [matMenuTriggerFor]="menu" aria-label="Open menu">
     <mat-icon>menu</mat-icon>
   </button>

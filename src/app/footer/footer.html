@@ -1,0 +1,44 @@
+<footer class="footer-container">
+  <div class="header-columns">
+    <div class="quick-links-column">
+      <h3>Quick Links</h3>
+      <a href="/"><mat-icon>home</mat-icon>Home</a>
+      <a href="/products"><mat-icon>grid_view</mat-icon>Products</a>
+      <a href="/about"><mat-icon>info</mat-icon>About</a>
+      <a href="/contact"><mat-icon>mail</mat-icon>Contact</a>
+    </div>
+
+    <div class="careers-column">
+      <h3>Careers</h3>
+      <a href="#"><mat-icon>group</mat-icon>Join Our Team</a>
+      <a href="#"><mat-icon>business_center</mat-icon>Career Opportunities</a>
+    </div>
+
+    <div class="customer-service-column">
+      <h3>Customer Service</h3>
+      <a href="#"><mat-icon>local_shipping</mat-icon>Shipping Information</a>
+      <a href="#"><mat-icon>assignment_return</mat-icon>Returns</a>
+      <a href="#"><mat-icon>question_mark</mat-icon>FAQs</a>
+      <a href="#"><mat-icon>contact_support</mat-icon>Contact Support</a>
+    </div>
+
+    <div class="connect-column">
+      <h3>Get the latest details and updates.</h3>
+
+      <form class="subscribe-form" (submit)="onSubmit($event)">
+        <mat-form-field>
+          <mat-label>Enter your email</mat-label>
+          <input matInput type="email" [formField]="emailField" />
+          @for (error of emailField().errors(); track error) {
+            <mat-error>{{ error.message }}</mat-error>
+          }
+        </mat-form-field>
+        <button matButton type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Electronics Storefront. All rights reserved.</p>
+  </div>
+</footer>

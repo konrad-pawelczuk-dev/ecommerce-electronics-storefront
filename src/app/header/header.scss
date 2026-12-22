@@ -79,10 +79,10 @@
 
 
 .branding-text {
-  position: relative; // Allows the text to be repositioned without affecting the layout.
-  left: 10px;          // Moves the text 6px to the right.
-  top: -6px;          // Moves the text 4px upward.
-  transform: none;    // Removes any previous transform positioning.
+  position: relative;
+  left: 10px;
+  top: -6px;
+  transform: none;
 }
 
 button > mat-icon {

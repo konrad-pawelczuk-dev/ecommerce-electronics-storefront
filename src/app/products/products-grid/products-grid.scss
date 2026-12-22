@@ -80,13 +80,24 @@ p {
 
 :host {
   position: relative;
-  min-height: 80vh; // gives the component an area to center within
+  min-height: 80vh;
 }
 
 app-loader {
   position: absolute;
   inset: 0;
   z-index: 1;
+}
+
+@media (max-width: 600px) {
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .products-grid > app-product-card {
+    min-width: 0;
+  }
 }
 
 

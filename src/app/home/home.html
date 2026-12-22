@@ -1,12 +1,8 @@
-<!-- home banner -->
 <section>
   <img src="images/home-banner.png" alt="Electronics banner" class="home-banner" />
 </section>
 
-<!-- horzontal line breack -->
 <hr class="horizontal-line" />
-
-<!-- shop by categorie section -->
 @if (!categoriesLoading() && !featuredLoading()) {
   <section class="categories-section">
     <div class="shop-by-category">
@@ -38,7 +34,6 @@
     </div>
   </section>
 
-  <!-- shop by feature item section-->
   <section class="featured-section">
     <div class="featured-heading">
       <h2>Featured Section</h2>
@@ -70,7 +65,6 @@
   </section>
 }
 
-<!-- services -->
 <section class="section-services">
   <mat-toolbar class="service-toolbar">
     <div class="service-item">
@@ -98,3 +92,5 @@
     </div>
   </mat-toolbar>
 </section>
+
+<app-footer></app-footer>

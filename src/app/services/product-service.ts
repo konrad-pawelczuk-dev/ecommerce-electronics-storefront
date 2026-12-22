@@ -12,10 +12,4 @@ export class ProductService {
   getProducts(): Observable<Product[]> {
     return this.http.get<Product[]>('products.json');
   }
-
-  /*
-  getProducts() {
-    return this.http.get<Product[]>('products.json');
-  }
-  */
 }

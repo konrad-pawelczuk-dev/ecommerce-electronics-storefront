@@ -31,17 +31,12 @@ import { delay } from 'rxjs';
   styleUrl: './products-grid.scss',
 })
 export class ProductsGrid implements OnInit {
-  // this creates a writable signal that initiates the value to an empty search
-  // reference value is only readable
-
   readonly pageSize = signal(25);
   readonly isLoading = signal(true);
   currentPage = signal(1);
 
   private dialog = inject(MatDialog);
   private productService = inject(ProductService);
-  // should be readonly because we are only using the service, not changing it
-  // not to mention how it works internally, prevents reassignment
   private readonly destroyRef = inject(DestroyRef);
 
   protected readonly searchTerm = signal('');
@@ -57,15 +52,10 @@ export class ProductsGrid implements OnInit {
 
   protected readonly cartService = inject(CartService);
   products = signal<Product[]>([]);
-  // because we only make a reference to the signal in the template
-  // read only mean that the value is being changed not the reference to object (signal)
 
   protected readonly filteredProducts = computed(() => {
     const term = this.searchTerm().toLocaleLowerCase().trim();
     if (!term) return this.products();
-
-    // includse return true if searchString appears as a substring of the reseult converthing
-    // this object to a string other return false
     return this.products().filter(
       (product) =>
         product.name.toLocaleLowerCase().includes(term) ||
@@ -116,7 +106,6 @@ export class ProductsGrid implements OnInit {
     this.loadProducts();
   }
 
-  // Custom function responsible for fetching products.
   private loadProducts(): void {
     this.productService
       .getProducts()
@@ -133,68 +122,4 @@ export class ProductsGrid implements OnInit {
         complete: () => this.isLoading.set(false),
       });
   }
-
 }
-
-/* loadProducts()
-Angular initializes the component and calls loadProducts().
-ProductService makes the HTTP request and returns an Observable.
-pipe() applies RxJS operators.
-subscribe() starts the request and listens for the response.
-next handles the returned products.
-error handles request failures.
-complete runs when the request finishes successfully.
-*/
-
-/*
-  ngOnInit(): void {
-    this.productService.getProducts().subscribe((products) => {
-      this.products.set(products);
-    });
-  }
-  */
-
-/*
-  ngOnDestroy() {
-    this.products().unsubscribe();
-
-  }
-  */
-
-/*
-  private cartService!: CartService;
-
-  ProductGrid(CartService: CartService) {
-    this.cartService = CartService;
-  }
-  */
-
-/*
-  protected trimSearch() {
-    // this how we update an existing signal by using the update method to get its
-    // current value, and from the current value we can computer and calculate a secondary
-    // value and update the existing signal
-    this.searchTerm.update((value => value.trim()));
-  }
-    */
-
-/*
-protected readonly products = signal<Product[]>([ ... ]);
-
-protected → the property can be accessed by the class and its template,
-but not generally from outside the component.
-
-readonly → you cannot reassign the products variable itself after it's created.
-You can still change the signal's value with methods like .set() or .update().
-
-products → the variable/property name.
-
-signal → Angular's function that creates a signal.
-
-<Product[]> → this is a TypeScript generic type. It tells signal that its value
-is an array ([]) of Product objects. Similar conceptually to Java generics like List<Product>.
-
-[ ... ] → the actual array of Product objects being stored inside the signal.
-
-So conceptually:
-*/

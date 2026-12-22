@@ -9,6 +9,7 @@ import { finalize } from 'rxjs';
 import { Category } from './categories';
 import { Featured } from './featured';
 import { MatIconModule } from '@angular/material/icon';
+import { Footer } from '../footer/footer';
 
 @Component({
   selector: 'app-home',
@@ -16,8 +17,9 @@ import { MatIconModule } from '@angular/material/icon';
     MatCardModule,
     MatProgressSpinnerModule,
     MatToolbarModule,
-    MatIconModule
-  ],
+    MatIconModule,
+    Footer
+],
   templateUrl: './home.html',
   styleUrl: './home.scss',
 })
