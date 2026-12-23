@@ -7,6 +7,8 @@
   margin-top: 12px;
 }
 
+
+
 .categories-section h2 {
   font-size: 24px;
   font-weight: 600;
@@ -147,7 +149,7 @@ mat-card-title {
 }
 
 .service-toolbar {
-  margin-top: 64px;
+  margin-top: 38px;
   height: 175px;
 
   display: grid;
@@ -281,3 +283,34 @@ mat-card-title {
     margin: 4px 0 0;
   }
 }
+
+
+
+.multi-repeating-conic-background {
+background:
+  repeating-conic-gradient(
+    from 0deg at 80% 50%,
+    #649fe00D 0% 8.25%,
+    #397bc70D 8.25% 16.5%,
+    #174b850D 16.5% 25%
+  ),
+  repeating-conic-gradient(
+    from 15deg at 50% 50%,
+    #a8d0f70D 0% 8.25%,
+    #649fe00D 8.25% 16.5%,
+    #397bc70D 16.5% 25%
+  ),
+  repeating-conic-gradient(
+    from 0deg at 20% 50%,
+    #397bc70D 0% 8.25%,
+    #174b850D 16.5% 25%,
+    #649fe00D 16.5% 25%
+  );
+
+background-color: #ebeef5;
+background-size: 1250px 1250px;
+background-attachment: fixed;
+}
+
+
+

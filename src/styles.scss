@@ -1,15 +1,12 @@
-// Include theming for Angular Material with `mat.theme()`.
-// This Sass mixin will define CSS variables that are used for styling Angular Material
-// components according to the Material 3 design spec.
-// Learn more about theming and how to use it for your application's
-// custom components at https://material.angular.dev/guide/theming
 @use '@angular/material' as mat;
 
 :root {
-  @include mat.toolbar-overrides((
-    container-background-color: rgb(255, 255, 255),
-    container-text-color: rgb(0, 0, 0),
-  ));
+  @include mat.toolbar-overrides(
+    (
+      container-background-color: rgb(255, 255, 255),
+      container-text-color: rgb(0, 0, 0),
+    )
+  );
 }
 
 html {
@@ -26,39 +23,34 @@ html {
   );
 }
 
+
 body {
-  // Default the application to a light color theme. This can be changed to
-  // `dark` to enable the dark color theme, or to `light dark` to defer to the
-  // user's system settings.
-  color-scheme: light;
-
-  // Set a default background, font and text colors for the application using
-  // Angular Material's system-level CSS variables. Learn more about these
-  // variables at https://material.angular.dev/guide/system-variables
-
-  // background-color: var(--mat-sys-surface);
-  background-color: #ebeef5; // previously the line on top was in effect
-  color: var(--mat-sys-on-surface);
-  font: var(--mat-sys-body-medium);
-
-  // Reset the user agent margin.
   margin: 0;
-  height: 100%;
-}
-/* You can add global styles to this file, and also import other style files */
+  min-height: 100vh;
 
-/*
+  background:
+  repeating-conic-gradient(
+    from 0deg at 80% 50%,
+    #649fe00D 0% 8.25%,
+    #397bc70D 8.25% 16.5%,
+    #174b850D 16.5% 25%
+  ),
+  repeating-conic-gradient(
+    from 15deg at 50% 50%,
+    #a8d0f70D 0% 8.25%,
+    #649fe00D 8.25% 16.5%,
+    #397bc70D 16.5% 25%
+  ),
+  repeating-conic-gradient(
+    from 0deg at 20% 50%,
+    #397bc70D 0% 8.25%,
+    #174b850D 16.5% 25%,
+    #649fe00D 16.5% 25%
+  );
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-*/
-
-.search-field .mat-mdc-text-field-wrapper {
-  background-color: white;
-  border-radius: 12px;
+background-color: #ebeef5;
+background-size: 1250px 1250px;
+background-attachment: fixed;
 }
 
 
@@ -80,3 +72,4 @@ body {
 *::after {
   box-sizing: border-box;
 }
+
